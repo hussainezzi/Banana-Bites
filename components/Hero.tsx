@@ -102,7 +102,7 @@ const Hero: React.FC<HeroProps> = ({ onBuyClick }) => {
            </div>
            <div className="animate-image-left opacity-0 absolute bottom-10 left-10 w-60 h-72 rounded-2xl overflow-hidden shadow-2xl transform -rotate-3 hover:rotate-0 transition-transform duration-500 z-10 border-4 border-white">
              <img 
-               src="https://res.cloudinary.com/de0cllasz/image/upload/v1763906443/Lunchbox_Delights__Sandwich_Juice_Snacks_dbuhpm.png" 
+               src="https://res.cloudinary.com/de0cllasz/image/upload/v1763906345/Roadtrip_Snack_Coastal_Adventure_xkjxmd.png" 
                alt="Lunchbox" 
                className="w-full h-full object-cover"
              />
